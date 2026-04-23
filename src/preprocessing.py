@@ -12,7 +12,7 @@ from sklearn.model_selection import train_test_split
 import random
 from collections import Counter
 
-def set_seed(seed=42):
+def set_seed(seed=45):
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
